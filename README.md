@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,100:bf91f3&height=200&section=header&text=Asilbek%20Yuldashev&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Python%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Asilbek Yuldashev" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,100:bf91f3&height=200&section=header&text=Asilbek%20Yuldashev&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Backend%20and%20Full-Stack%20Python%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Asilbek Yuldashev" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Asilbek;Backend+%26+Full-Stack+Python+Developer;Django+%E2%80%A2+DRF+%E2%80%A2+PostgreSQL;Building+Telegram+bots+with+Aiogram;Currently+learning+Machine+Learning" alt="Typing SVG" />
 
