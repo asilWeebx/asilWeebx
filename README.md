@@ -1,35 +1,61 @@
-![python](https://github.com/QuvonchbekBobojonov/QuvonchbekBobojonov/assets/111079758/4e9d54f0-4b02-4e71-aab9-2c51b352405a)
+<div align="center">
 
-<h1 align="center">Hi , I'm Yuldashev Asilbek</h1>
-<h3 align="center">A passionate backend and full stack python developer from Uzbekistan</h3>
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/majdimokhtar/github-images/main/rightimagemajdigithub.gif?token=GHSAT0AAAAAABUZ7SAQ6CWAJ3EWM7P3WSBUY3GNLNQ">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,100:bf91f3&height=200&section=header&text=Asilbek%20Yuldashev&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Python%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Asilbek Yuldashev" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Asilweebx&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Asilweebx" /> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Asilbek;Backend+%26+Full-Stack+Python+Developer;Django+%E2%80%A2+DRF+%E2%80%A2+PostgreSQL;Building+Telegram+bots+with+Aiogram;Currently+learning+Machine+Learning" alt="Typing SVG" />
 
--  I’m currently working on **I am not working at the moment**
+<br/>
 
--  I’m currently learning **Machine Learning**
+<a href="https://linkedin.com/in/asilbek-yuldoshev-154065264"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn" /></a>&nbsp;
+<a href="https://instagram.com/a.yuldashevv_"><img src="https://skillicons.dev/icons?i=instagram" height="36" alt="Instagram" /></a>&nbsp;
+<a href="mailto:asilweb9999@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="36" alt="Email" /></a>
 
--  Ask me about **Django, Django rest framework, Python, javascript, <br/> Aiogram, CSS Sqlite3 PostgreSql and more...**
+<br/><br/>
 
--  How to reach me **asilweb9999@gmail.com**
+<img src="https://komarev.com/ghpvc/?username=asilweebx&label=Profile%20views&color=70a5fd&style=flat-square" alt="Profile views" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/asilbek-yuldoshev-154065264" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Asilweebx" height="30" width="40" /></a>
-<a href="https://instagram.com/a.yuldashevv_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="AsilWeebx" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"></a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a>
-<a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=asilweebx&show_icons=true&locale=en&layout=compact" alt="asilweebx" /></p>
+## 👨‍💻 About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=asilweebx&show_icons=true&locale=en" alt="Asilweebx" /></p>
+```python
+class Asilbek:
+    role     = "Backend & Full-Stack Python Developer"
+    location = "Uzbekistan 🇺🇿"
+    stack    = ["Python", "Django", "DRF", "Aiogram", "PostgreSQL"]
+    learning = "Machine Learning 🤖"
+    status   = "Open to new opportunities 🚀"
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=asilweebx&" alt="asilweebx" /></p>
+    def ask_me_about(self):
+        return ["Django", "DRF", "Python", "JavaScript", "Aiogram", "PostgreSQL", "..."]
+```
+
+## 🛠 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,django,js,html,css,tailwind,bootstrap,figma,postgres,mysql,sqlite,firebase,git,github,linux,gcp&perline=8" alt="Tech stack" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
+<img src="https://img.shields.io/badge/Aiogram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Aiogram" />
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=asilWeebx&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asilWeebx&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=asilWeebx&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf91f3,100:70a5fd&height=120&section=footer" width="100%" alt="footer" />
